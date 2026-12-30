@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or its archived outputs, cite the associated Environmental Pollution manuscript and the versioned repository record."
+title: "APR-Net: Anchored Residual Learning for Multi-Horizon PM2.5 Forecasting"
+authors:
+  - family-names: Duvvuri
+    given-names: Suneel Kumar
+  - family-names: Goutham
+    given-names: M R
+version: "1.0.0"

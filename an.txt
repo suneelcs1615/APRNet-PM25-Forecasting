@@ -1,0 +1,211 @@
+
+## ('AP', 1) 4138
+                      mean     sd    RMSE     MAE     R2    POD    FAR    CSI      lo      hi
+LightGBM            10.271  0.020  10.255   6.864  0.798  0.718  0.145  0.640   9.147  11.372
+LightGBM+anchor     10.079  0.017  10.054   6.656  0.805  0.747  0.164  0.652   8.969  11.129
+Ridge               10.910  0.000  10.910   7.471  0.771  0.690  0.161  0.609   9.798  12.022
+Persistence         10.622  0.000  10.622   6.849  0.783  0.786  0.222  0.642   9.422  11.833
+Climatology         19.531  0.000  19.531  14.451  0.266  0.375  0.189  0.345  17.420  21.852
+MLP                 11.321  0.113  11.064   7.565  0.764  0.667  0.137  0.603   9.864  12.275
+MLP+anchor          10.250  0.083  10.139   6.665  0.802  0.730  0.162  0.640   9.019  11.246
+DLinear             10.457  0.117  10.407   7.045  0.792  0.732  0.158  0.643   9.300  11.459
+DLinear+anchor      10.279  0.095  10.156   6.693  0.801  0.753  0.169  0.653   9.026  11.284
+LSTM                11.207  0.148  10.994   7.642  0.767  0.723  0.181  0.623   9.920  12.082
+LSTM+anchor         10.207  0.086  10.077   6.693  0.805  0.749  0.178  0.645   8.987  11.158
+GRU                 10.808  0.261  10.639   7.305  0.782  0.723  0.170  0.630   9.555  11.710
+GRU+anchor          10.314  0.096  10.166   6.757  0.801  0.739  0.180  0.636   9.070  11.244
+CNN-LSTM            11.257  0.227  10.977   7.583  0.768  0.726  0.166  0.635   9.880  12.050
+CNN-LSTM+anchor     10.252  0.107  10.077   6.626  0.805  0.740  0.155  0.652   8.986  11.181
+TCN                 10.960  0.154  10.584   7.278  0.784  0.742  0.201  0.626   9.520  11.615
+TCN+anchor          10.642  0.156  10.383   7.003  0.793  0.747  0.184  0.639   9.291  11.454
+Transformer         11.015  0.069  10.722   7.429  0.779  0.725  0.160  0.637   9.681  11.785
+Transformer+anchor  10.278  0.101  10.063   6.652  0.805  0.737  0.149  0.653   8.959  11.164
+PatchTST            11.165  0.277  10.635   7.282  0.782  0.714  0.158  0.630   9.576  11.680
+PatchTST+anchor     10.229  0.119  10.051   6.651  0.806  0.747  0.188  0.637   8.949  11.128
+N-BEATS             11.300  0.184  10.836   7.410  0.774  0.706  0.165  0.619   9.687  11.902
+N-BEATS+anchor      10.194  0.142  10.040   6.625  0.806  0.744  0.163  0.650   8.941  11.134
+APR                 10.780  0.208  10.459   7.087  0.789  0.742  0.166  0.646   9.310  11.616
+APR+anchor          10.043  0.060   9.917   6.505  0.811  0.772  0.174  0.664   8.828  11.012
+
+## ('AP', 3) 4120
+                   mean     sd    RMSE     MAE     R2    POD    FAR    CSI
+LightGBM         15.085  0.020  15.069  10.341  0.565  0.467  0.215  0.414
+LightGBM+anchor  14.695  0.008  14.679  10.036  0.587  0.519  0.218  0.453
+Ridge            15.834  0.000  15.834  11.286  0.520  0.449  0.216  0.400
+Persistence      16.585  0.000  16.585  10.944  0.473  0.635  0.370  0.462
+Climatology      19.597  0.000  19.597  14.496  0.264  0.376  0.183  0.347
+DLinear          15.552  0.233  15.492  10.950  0.540  0.477  0.220  0.421
+DLinear+anchor   15.448  0.364  15.328  10.523  0.550  0.467  0.233  0.409
+GRU              16.318  0.353  16.176  11.481  0.499  0.428  0.181  0.391
+GRU+anchor       15.367  0.312  15.143  10.389  0.561  0.505  0.221  0.442
+TCN              16.968  0.679  16.455  11.691  0.481  0.540  0.324  0.429
+TCN+anchor       15.998  0.381  15.547  10.863  0.537  0.528  0.289  0.435
+PatchTST         16.765  0.423  16.380  11.693  0.486  0.360  0.186  0.333
+PatchTST+anchor  15.126  0.262  14.783  10.187  0.581  0.523  0.235  0.450
+N-BEATS          16.392  0.396  15.921  11.504  0.514  0.434  0.223  0.386
+N-BEATS+anchor   15.245  0.247  14.921  10.105  0.573  0.470  0.199  0.421
+APR              16.613  0.849  16.110  11.368  0.503  0.427  0.200  0.385
+APR+anchor       15.123  0.294  14.861  10.151  0.577  0.516  0.236  0.445
+
+## ('AP', 7) 3470
+                   mean     sd    RMSE     MAE     R2    POD    FAR    CSI
+LightGBM         17.177  0.178  17.157  12.239  0.486  0.418  0.181  0.383
+LightGBM+anchor  16.494  0.056  16.469  11.659  0.526  0.470  0.201  0.420
+Ridge            18.595  0.000  18.595  13.567  0.396  0.328  0.248  0.296
+Persistence      20.050  0.000  20.050  13.774  0.298  0.585  0.408  0.417
+Climatology      18.790  0.000  18.790  13.601  0.383  0.422  0.176  0.387
+DLinear          18.081  0.336  17.948  12.843  0.437  0.299  0.212  0.276
+DLinear+anchor   17.926  0.357  17.829  12.486  0.445  0.293  0.181  0.275
+GRU              17.866  0.521  17.504  12.742  0.465  0.383  0.191  0.351
+GRU+anchor       17.013  0.482  16.395  11.634  0.531  0.513  0.254  0.436
+TCN              18.067  0.405  17.489  12.759  0.466  0.438  0.201  0.395
+TCN+anchor       17.605  0.172  16.950  12.020  0.498  0.475  0.207  0.423
+PatchTST         18.044  0.371  17.053  12.664  0.492  0.505  0.199  0.449
+PatchTST+anchor  17.554  0.321  16.732  11.762  0.511  0.487  0.230  0.425
+N-BEATS          17.892  0.321  17.274  12.583  0.479  0.413  0.208  0.372
+N-BEATS+anchor   17.467  0.587  16.455  11.545  0.527  0.468  0.196  0.420
+APR              18.392  0.587  17.830  12.899  0.445  0.381  0.181  0.351
+APR+anchor       17.351  0.377  16.871  11.776  0.503  0.456  0.227  0.402
+
+## ('TS', 1) 9264
+                   mean     sd    RMSE     MAE     R2    POD    FAR    CSI
+LightGBM         11.353  0.005  11.346   4.695  0.577  0.604  0.241  0.507
+LightGBM+anchor  11.232  0.031  11.219   4.664  0.586  0.606  0.245  0.506
+Ridge            11.690  0.000  11.690   5.218  0.551  0.491  0.225  0.430
+Persistence      12.806  0.000  12.806   4.893  0.461  0.690  0.321  0.520
+Climatology      16.274  0.000  16.274  10.109  0.129  0.345  0.625  0.219
+GRU+anchor       11.526  0.231  11.446   4.755  0.569  0.499  0.219  0.438
+PatchTST+anchor  11.539  0.196  11.423   4.769  0.571  0.534  0.246  0.455
+N-BEATS+anchor   11.545  0.191  11.436   4.705  0.570  0.525  0.223  0.456
+APR+anchor       11.448  0.206  11.328   4.665  0.578  0.502  0.223  0.439
+
+## ('KA', 1) 13309
+                   mean     sd    RMSE    MAE     R2    POD    FAR    CSI
+LightGBM          8.343  0.012   8.334  4.656  0.723  0.311  0.264  0.280
+LightGBM+anchor   8.310  0.013   8.303  4.629  0.725  0.327  0.251  0.295
+Ridge             8.611  0.000   8.611  4.913  0.704  0.275  0.281  0.249
+Persistence       9.585  0.000   9.585  4.920  0.633  0.553  0.445  0.383
+Climatology      13.375  0.000  13.375  9.073  0.286  0.000  1.000  0.000
+GRU+anchor        8.311  0.015   8.261  4.676  0.728  0.361  0.282  0.316
+PatchTST+anchor   8.399  0.015   8.337  4.664  0.723  0.351  0.304  0.304
+N-BEATS+anchor    8.401  0.081   8.356  4.669  0.721  0.297  0.266  0.268
+APR+anchor        8.329  0.073   8.267  4.612  0.727  0.345  0.254  0.309
+
+VAL {'APR': 11.666, 'Transformer': 11.705, 'LightGBM': 11.708, 'LightGBM+anchor': 11.71, 'CNN-LSTM+anchor': 11.718, 'MLP+anchor': 11.751, 'Transformer+anchor': 11.754, 'PatchTST': 11.759, 'GRU': 11.76, 'LSTM': 11.766, 'APR+anchor': 11.771, 'N-BEATS+anchor': 11.774, 'GRU+anchor': 11.786, 'TCN': 11.823, 'TCN+anchor': 11.827, 'PatchTST+anchor': 11.844, 'DLinear+anchor': 11.871, 'CNN-LSTM': 11.893, 'LSTM+anchor': 11.908, 'DLinear': 11.924, 'N-BEATS': 11.949, 'MLP': 12.215} ref APR
+DM APR vs LightGBM 1.87 0.062 holm 0.45
+DM APR vs LightGBM+anchor 2.69 0.0073 holm 0.12
+DM APR vs Ridge -2.77 0.0058 holm 0.1
+DM APR vs Persistence -0.79 0.43 holm 1
+DM APR vs Climatology -7.67 5.5e-14 holm 1.2e-12
+DM APR vs MLP -5.3 1.5e-07 holm 3.2e-06
+DM APR vs MLP+anchor 1.92 0.056 holm 0.45
+DM APR vs DLinear 0.29 0.77 holm 1
+DM APR vs DLinear+anchor 1.81 0.07 holm 0.45
+DM APR vs LSTM -8.84 7.3e-18 holm 1.7e-16
+DM APR vs LSTM+anchor 2.25 0.025 holm 0.27
+DM APR vs GRU -2.8 0.0052 holm 0.098
+DM APR vs GRU+anchor 2.0 0.046 holm 0.41
+DM APR vs CNN-LSTM -8.08 2.7e-15 holm 6.2e-14
+DM APR vs CNN-LSTM+anchor 2.43 0.015 holm 0.2
+DM APR vs TCN -1.05 0.29 holm 1
+DM APR vs TCN+anchor 0.53 0.6 holm 1
+DM APR vs Transformer -2.16 0.031 holm 0.31
+DM APR vs Transformer+anchor 2.42 0.016 holm 0.2
+DM APR vs PatchTST -1.35 0.18 holm 0.88
+DM APR vs PatchTST+anchor 2.48 0.013 holm 0.19
+DM APR vs N-BEATS -3.28 0.0011 holm 0.021
+DM APR vs N-BEATS+anchor 2.65 0.0083 holm 0.12
+DM APR vs APR+anchor 2.75 0.0061 holm 0.1
+
+ANCHOR ('AP', 1) wilcoxon p 0.0009765625 mean diff -0.7067003847319703
+MLP -1.07 -4.71 holm 1.5e-05
+DLinear -0.178 -3.91 holm 0.0004
+LSTM -1.0 -6.56 holm 8.4e-10
+GRU -0.494 -4.78 holm 1.3e-05
+CNN-LSTM -1.004 -6.66 holm 4.8e-10
+TCN -0.319 -3.5 holm 0.0015
+Transformer -0.736 -7.76 holm 3.2e-13
+PatchTST -0.937 -6.39 holm 2.1e-09
+N-BEATS -1.105 -7.28 holm 8.8e-12
+APR -0.738 -2.75 holm 0.012
+LightGBM -0.192 -1.88 holm 0.061
+
+ANCHOR ('AP', 3) wilcoxon p 0.015625 mean diff -0.9558439726665932
+DLinear -0.104 -1.21 holm 0.23
+GRU -0.951 -6.17 holm 7.1e-09
+TCN -0.969 -6.03 holm 1.3e-08
+PatchTST -1.639 -4.59 holm 2.1e-05
+N-BEATS -1.147 -6.4 holm 1.9e-09
+APR -1.491 -3.62 holm 0.00093
+LightGBM -0.39 -1.76 holm 0.16
+
+ANCHOR ('AP', 7) wilcoxon p 0.015625 mean diff -0.5871606232037817
+DLinear -0.155 -0.76 holm 0.6
+GRU -0.853 -3.03 holm 0.018
+TCN -0.462 -2.6 holm 0.048
+PatchTST -0.49 -1.04 holm 0.6
+N-BEATS -0.425 -2.98 holm 0.018
+APR -1.041 -2.51 holm 0.049
+LightGBM -0.683 -2.01 holm 0.13
+
+ZERO TS
+                   RMSE    MAE     R2    POD    FAR    CSI
+Persistence      12.806  4.893  0.461  0.690  0.321  0.520
+LightGBM         11.618  5.049  0.556  0.504  0.205  0.446
+LightGBM+anchor  11.631  5.000  0.555  0.588  0.253  0.490
+GRU              11.970  5.669  0.529  0.274  0.173  0.259
+GRU+anchor       11.461  5.091  0.568  0.473  0.224  0.416
+N-BEATS          12.206  5.863  0.510  0.415  0.222  0.372
+N-BEATS+anchor   11.531  4.914  0.563  0.583  0.254  0.486
+PatchTST         11.925  5.604  0.532  0.386  0.214  0.349
+PatchTST+anchor  11.438  4.943  0.570  0.599  0.252  0.499
+APR              11.938  5.487  0.531  0.259  0.190  0.245
+APR+anchor       11.323  4.677  0.578  0.589  0.244  0.495
+ DM APR+anchor vs Persistence [-1.9349, 0.0534]
+ DM APR+anchor vs LightGBM [-2.1399, 0.0327]
+ DM APR+anchor vs LightGBM+anchor [-2.5155, 0.0121]
+ DM APR+anchor vs GRU [-5.1643, 0.0]
+ DM APR+anchor vs GRU+anchor [-2.6642, 0.0079]
+ DM APR+anchor vs N-BEATS [-5.6775, 0.0]
+ DM APR+anchor vs N-BEATS+anchor [-4.2998, 0.0]
+ DM APR+anchor vs PatchTST [-5.0702, 0.0]
+ DM APR+anchor vs PatchTST+anchor [-5.1954, 0.0]
+ DM APR+anchor vs APR [-4.2505, 0.0]
+
+ZERO KA
+                  RMSE    MAE     R2    POD    FAR    CSI
+Persistence      9.585  4.920  0.633  0.553  0.445  0.383
+LightGBM         8.493  4.935  0.712  0.341  0.272  0.303
+LightGBM+anchor  8.810  4.887  0.690  0.439  0.364  0.351
+GRU              8.760  5.333  0.694  0.345  0.324  0.296
+GRU+anchor       8.641  4.945  0.702  0.405  0.312  0.342
+N-BEATS          8.981  5.566  0.678  0.248  0.299  0.224
+N-BEATS+anchor   8.655  4.808  0.701  0.407  0.338  0.337
+PatchTST         8.804  5.292  0.691  0.353  0.337  0.299
+PatchTST+anchor  8.652  4.878  0.701  0.425  0.355  0.345
+APR              8.532  5.081  0.710  0.377  0.327  0.319
+APR+anchor       8.559  4.767  0.708  0.427  0.353  0.346
+ DM APR+anchor vs Persistence [-3.2321, 0.0013]
+ DM APR+anchor vs LightGBM [0.7355, 0.4623]
+ DM APR+anchor vs LightGBM+anchor [-2.9285, 0.0035]
+ DM APR+anchor vs GRU [-1.9544, 0.051]
+ DM APR+anchor vs GRU+anchor [-2.7087, 0.0069]
+ DM APR+anchor vs N-BEATS [-4.0158, 0.0001]
+ DM APR+anchor vs N-BEATS+anchor [-2.5917, 0.0097]
+ DM APR+anchor vs PatchTST [-2.8388, 0.0047]
+ DM APR+anchor vs PatchTST+anchor [-3.2685, 0.0011]
+ DM APR+anchor vs APR [0.2676, 0.7891]
+
+FRIEDMAN 47 FriedmanchisquareResult(statistic=np.float64(163.59767891682782), pvalue=np.float64(5.854465842118931e-30)) {'Persistence': np.float64(7.91), 'LightGBM': np.float64(4.74), 'LightGBM+anchor': np.float64(5.62), 'GRU': np.float64(7.64), 'GRU+anchor': np.float64(4.85), 'N-BEATS': np.float64(8.96), 'N-BEATS+anchor': np.float64(4.45), 'PatchTST': np.float64(8.34), 'PatchTST+anchor': np.float64(4.77), 'APR': np.float64(6.0), 'APR+anchor': np.float64(2.72)}
+PI 1 APR+anchor cov 0.929 width 37.3 cov>60 0.916
+PI 1 LightGBM+anchor cov 0.933 width 37.1 cov>60 0.925
+PI 3 APR+anchor cov 0.921 width 52.9 cov>60 0.872
+PI 3 LightGBM+anchor cov 0.93 width 54.2 cov>60 0.909
+PI 7 APR+anchor cov 0.902 width 55.8 cov>60 0.827
+PI 7 LightGBM+anchor cov 0.93 width 62.7 cov>60 0.921
+Persistence {'Winter (Dec-Feb)': 14.69, 'Pre-monsoon (Mar-May)': 7.32, 'Monsoon (Jun-Sep)': 6.14, 'Post-monsoon (Oct-Nov)': 14.78}
+LightGBM+anchor {'Winter (Dec-Feb)': 13.95, 'Pre-monsoon (Mar-May)': 7.03, 'Monsoon (Jun-Sep)': 5.99, 'Post-monsoon (Oct-Nov)': 13.69}
+APR+anchor {'Winter (Dec-Feb)': 13.89, 'Pre-monsoon (Mar-May)': 6.91, 'Monsoon (Jun-Sep)': 5.65, 'Post-monsoon (Oct-Nov)': 13.58}
+GRU {'Winter (Dec-Feb)': 14.87, 'Pre-monsoon (Mar-May)': 7.38, 'Monsoon (Jun-Sep)': 6.94, 'Post-monsoon (Oct-Nov)': 13.81}
+{'Monsoon (Jun-Sep)': 1426, 'Pre-monsoon (Mar-May)': 1073, 'Winter (Dec-Feb)': 939, 'Post-monsoon (Oct-Nov)': 700}
+CFG {'MLP0': (32, 0.006, 0.3, 0.001), 'MLP1': (64, 0.003, 0.3, 0.05), 'DLinear0': (64, 0.001, 0.15, 0.001), 'DLinear1': (16, 0.006, 0.0, 0.01), 'LSTM0': (64, 0.003, 0.3, 0.05), 'LSTM1': (32, 0.006, 0.3, 0.001), 'GRU0': (64, 0.003, 0.3, 0.05), 'GRU1': (64, 0.003, 0.3, 0.05), 'CNN-LSTM0': (64, 0.001, 0.3, 0.01), 'CNN-LSTM1': (16, 0.001, 0.0, 0.05), 'TCN0': (64, 0.003, 0.3, 0.05), 'TCN1': (64, 0.003, 0.3, 0.05), 'Transformer0': (64, 0.003, 0.3, 0.05), 'Transformer1': (32, 0.006, 0.3, 0.001), 'PatchTST0': (32, 0.006, 0.3, 0.001), 'PatchTST1': (32, 0.006, 0.3, 0.001), 'N-BEATS0': (32, 0.006, 0.3, 0.001), 'N-BEATS1': (32, 0.006, 0.3, 0.001), 'APR0': (32, 0.003, 0.15, 0.01), 'APR1': (64, 0.003, 0.3, 0.05)}
